@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>entertainment web app</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body >
+    <div class="min-h-screen bg-bluedark flex flex-col md:flex-row">
+    
+        <div class="nav-bar">
+
+              <div>
+                <img src="./assets/icons/red.svg" alt="logo" class="w-7 h-7 cursor-pointer">
+              </div>
+           <div class="flex flex-row gap-10 md:flex-col md:gap-8 [&>img]:w-5 [&>img]:h-5">
+            <img src="./assets/icons/square.svg" alt="square-icon" class="cursor-pointer hover:scale-110 transition duration-300">
+            <img src="./assets/icons/tape.svg" alt="tape-icon" class="cursor-pointer hover:scale-110 transition duration-300">
+            <img src="./assets/icons/tv.svg" alt="tv-icon" class="cursor-pointer hover:scale-110 transition duration-300">
+            <img src="./assets/icons/mark.svg" alt="mark-icon" class="cursor-pointer hover:scale-110 transition duration-300">
+            
+           </div>
+
+           <div>
+           <img src="./assets/icons/profile-image.svg" alt="profile-icon" class="w-6 h-6 md:w-10 md:h-10 md:mt-auto cursor-pointer">
+           </div>
+        </div>
+        
+      <div class="flex flex-col ml-8 mt-16 gap-8 flex-1 md:overflow-visible overflow-x-auto">
+        
+        
+        <div class="flex items-center gap-8 w-96">
+            <img src="./assets/icons/search.svg" alt="search-logo">
+            <input type="search" placeholder="Search for movies or TV series" class="placeholder-gray-400 outline-none text-white w-full font-medium text-[18px] bg-transparent">
+        </div>
+
+        <h2 class="text-white capitalize font-medium text-2xl">trending</h2>
+
+    
+        
+      <div class="flex gap-10 overflow-x-scroll scrollbar-hide overflow-y-hidden">
+        <div class="relative shrink-0 w-[75vw] md:w-auto">
+            <img src="./assets/images/beyond-earth.svg" alt="beyond-earth" class="transition duration-400 hover:scale-105 w-full md:w-115 md:h-57">
+            <img src="./assets/icons/bookmark-icon.svg" alt="bookmark-icon" class="absolute top-2 right-2 cursor-pointer transition duration-300 hover:opacity-60">
+            
+            
+            <div class="absolute md:top-38 left-6 bottom-3">
+                <div class="flex items-center gap-1 text-gray-300 text-[16px] font-medium">
+                    <span>2019</span>
+                    <span>•</span>
+                    <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                    <span>Movie</span>
+                    <span>•</span>
+                    <span>PG</span>
+                </div>
+                <p class="movie-title">Beyond Earth</p>
+            </div>
+        </div>
+
+        <div class="relative shrink-0 w-[75vw] md:w-auto">
+            <img src="./assets/images/bottom-gear.svg" alt="bottom-gear" class="transition duration-400 hover:scale-105 w-full md:w-115 md:h-57">
+            <img src="./assets/icons/bookmark-icon.svg" alt="bookmark-icon" class="absolute top-2 right-2 cursor-pointer transition duration-300 hover:opacity-60">
+            
+            
+            <div class="absolute md:top-38 left-6 bottom-3">
+                <div class="flex items-center gap-1 text-gray-300 text-[16px] font-medium">
+                    <span>2021</span>
+                    <span>•</span>
+                    <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                    <span>Movie</span>
+                    <span>•</span>
+                    <span>PG</span>
+                </div>
+                <p class="movie-title">bottom gear</p>
+            </div>
+        </div>
+
+          <div class="relative shrink-0 w-[75vw] md:w-auto">
+            <img src="./assets/images/undiscovered-cities.svg" alt="undiscovered-cities " class="transition duration-400 hover:scale-105 md:w-115 md:h-57">
+            <img src="./assets/icons/bookmark-icon.svg" alt="bookmark-icon" class="absolute top-2 right-2 cursor-pointer transition duration-300 hover:opacity-60">
+            
+            
+            <div class="absolute md:top-38 left-6 bottom-3">
+                <div class="flex items-center gap-1 text-gray-300 text-[16px] font-medium">
+                    <span>2019</span>
+                    <span>•</span>
+                    <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                    <span>TV Series</span>
+                    <span>•</span>
+                    <span>E</span>
+                </div>
+                <p class="movie-title">undiscovered cities</p>
+            </div>
+        </div>
+
+      </div>
+
+
+
+      <h2 class="text-white capitalize font-medium text-2xl">Recommended for you</h2>
+
+        <div class="grid md:grid-cols-4 md:gap-10 md:pr-8 pr-4 gap-3.75 grid-cols-2 mb-10">
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/the-great-lands.svg" alt="the-great-lands" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2019</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">the great land</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/the-diary.svg" alt="the-diary" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2019</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">the diary</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/earth's-untouched.svg" alt="earth's-untouched" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">earth's untouched</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/no-land-beyond.svg" alt="no-land-beyond" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2019</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">no land beyond</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/during-the-hunt.svg" alt="during-the-hunt" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2016</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">during the hunt</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/autosport-theseries.svg" alt="auto sport The Series" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2016</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">autosport the series</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/same-answerII.svg" alt="same-answerII" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>E</span>
+                    </div>
+                    <h2 class="movie-title">same answer II</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/below-echo.svg" alt="below-echo" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2016</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">below echo</h2>
+                </div>
+
+                 
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/the-rockies.svg" alt="the-rockies" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2015</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>E</span>
+                    </div>
+                    <h2 class="movie-title">the rockies</h2>
+                </div>
+
+
+                  <div class="flex flex-col relative">
+                  <img src="./assets/images/relentless.svg" alt="relentless" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">relentless</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/community-of-ours.svg" alt="community-of-ours" class="transition duration-400 hover:scale-105">
+                  <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    
+                      <div class="movie-details">
+                                <span>2018</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">community of ours</h2>
+                </div>
+
+
+                 <div class="flex flex-col relative">
+                  <img src="./assets/images/van-life.svg" alt="van-life" class="transition duration-400 hover:scale-105">
+                  <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 rig" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2015</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">van life</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/the-heiress.svg" alt="the-heiress" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2021</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">the heiress</h2>
+                </div>
+
+
+                  <div class="flex flex-col relative">
+                  <img src="./assets/images/off-the-track.svg" alt="off-the-track" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">off the track</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/whispering-hill.svg" alt="whispering-hill" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>E</span>
+                    </div>
+                    <h2 class="movie-title">whispering hill</h2>
+                </div>
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/112.svg" alt="below-echo" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2013</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">112</h2>
+                </div>
+
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/lone-heart.svg" alt="lone-heart" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>E</span>
+                    </div>
+                    <h2 class="movie-title">lone heart</h2>
+                </div>
+
+
+                
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/production-line.svg" alt="production-line" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2018</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">production line</h2>
+                </div>
+
+                
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/dogs.svg" alt="dogs" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2016</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>E</span>
+                    </div>
+                    <h2 class="movie-title">dogs</h2>
+                </div>
+
+
+                
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/asia-in-24-days.svg" alt="asia-in-24-days" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2020</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">asia in 24 days</h2>
+                </div>
+
+                
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/the-tasty-tour.svg" alt="the-tasty-tour" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2016</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">the tasy tour</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/darker.svg" alt="darker" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">darker</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/unresolved-cases.svg" alt="unresolved-caseslass="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/bookmark-icon.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2018</span>
+                                <span>•</span>
+                                <img src="./assets/icons/tvicon.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>TV Series</span>
+                                <span>•</span>
+                                <span>18+</span>
+                    </div>
+                    <h2 class="movie-title">unresolved cases</h2>
+                </div>
+
+
+                <div class="flex flex-col relative">
+                  <img src="./assets/images/mission-saturn.svg" alt="mission-saturn" class="transition duration-400 hover:scale-105">
+                   <img  src="./assets/icons/markedbookmark.svg" class="absolute top-4 right-4 cursor-pointer hover:opacity-60" alt="bookmark-icon">
+                    <div class="movie-details">
+                                <span>2017</span>
+                                <span>•</span>
+                                <img src="./assets/icons/movietape.svg" class="w-3 h-3" alt="tape-icon">
+                                <span>Movie</span>
+                                <span>•</span>
+                                <span>PG</span>
+                    </div>
+                    <h2 class="movie-title">mission:saturn</h2>
+                </div>
+
+
+        </div>
+    </div>
+</div>
+</body>
+</html>

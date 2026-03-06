@@ -1,0 +1,30 @@
+@import "tailwindcss"; 
+
+
+@theme{
+    --color-bluedark: #10141E;
+    --color-bluelight: #161D2F;
+    --color-red:#FC4747;
+}
+
+.movie-title{
+    @apply text-white font-medium capitalize md:text-[20px] text-[16px] transition duration-200 hover:text-orange-600 cursor-pointer;
+}
+
+
+.scrollbar-hide {
+        -ms-overflow-style: none;  
+            
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;              
+    }
+
+.movie-details{
+    @apply flex items-center gap-1 text-gray-300 md:text-[16px] text-[12px] mt-2;
+}
+
+.nav-bar{
+    @apply bg-bluelight w-full flex flex-row justify-between md:flex-col md:justify-around items-center px-6 py-3 h-16 
+            md:w-20 md:h-150 md:gap-16 md:rounded-2xl md:pt-8 md:pb-8 md:mt-8 md:ml-8
+}
